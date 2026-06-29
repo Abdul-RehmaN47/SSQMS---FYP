@@ -1,0 +1,12 @@
+# Ignore dependency directories in subfolders
+client/node_modules/
+server/node_modules/
+
+# Ignore environment variable files
+client/.env
+client/.env.local
+server/.env
+server/.env.local
+
+# Ignore api files
+client/services/api.js
